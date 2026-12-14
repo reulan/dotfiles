@@ -1,18 +1,16 @@
 # dotfiles
 
-reulan's dotfiles for bootstrapping the following operating systems:
-- MacOS
-- Linux (Arch / Debian)
+The following utlities are used.
 
-The following utlities are used, some which are shared across all distributions and some which I specificially prefer as a user of the operating system.
+## Shell
+I use the `zsh` shell which is further enhanced using [oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh).
 
-Shared:
+## Terminal
 - [kitty](https://github.com/kovidgoyal/kitty) | terminal emulator
-- [nvim](https://www.vim.org/) | command line text editor
-- [i3](https://i3wm.org/) | tiling window manager
 
-## Overview
-### vim
+## Text Editor
+- [neovim](https://www.vim.org/) | command line text editor
+
 I use vim day-to-day for most of my file editing, bascially anything that's not monolith or microservice with many many moving parts.
 
 Within the .vimrc, I support:
@@ -35,23 +33,9 @@ See `.vimrc` / `init.vim` for the source of truth for the plugins.
 :PlugClean
 ```
 
-### Terminal
-I use the ZSH shell which is further enhanced using [oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh).
+## Window Manager
+- [i3](https://i3wm.org/) | tiling window manager
 
-
-### Keybindings
-Generally designed around vim style keybindings.
-h = left (previous window/desktop)
-j = down
-k = up
-l = right (next window/desktop)
-
-I do believe modifiers should be unique to the application, as this has bit me in the past.
-
-* kitty (ctrl+shift)
-* skhd (alt+)
-* yabai (ctrl+!shift, cmd+)
-* vim (leader, and vim specifics)
 
 ## Installation
 The setup script is intended to be used when a new system is being installed.
@@ -62,6 +46,21 @@ The script will detect your `$OSTYPE`, and then install specific dotfiles depend
 cd ~/dotfiles
 bash setup.sh
 ```
+
+## Other
+### Keybindings
+Generally designed around vim style keybindings.
+h = left (previous window/desktop)
+j = down
+k = up
+l = right (next window/desktop)
+
+I do believe modifiers should be unique to the application, as this has bit me in the past.
+
+* vim (leader, and vim specifics)
+* kitty (ctrl+shift)
+* yabai (ctrl+!shift, cmd+)
+* skhd (alt+)
 
 ### colorschemes
 Kitty themes are located in: `./shared/kitty/colorscheme.conf`
